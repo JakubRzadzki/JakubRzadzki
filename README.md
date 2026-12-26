@@ -16,6 +16,7 @@ I build **AI agents on AWS** and the **data platforms** that feed them. I do it 
 
 - **Agents:** built with Strands Agents, shipped as container images to Amazon Bedrock AgentCore, models behind LiteLLM, tools over MCP. Developers and non-technical colleagues use them in their daily work.
 - **Data:** delta-load ETL in Python, PostgreSQL and AWS Lambda, PySpark jobs, and moving sources into a medallion lakehouse.
+- **Costs:** dashboards that show what our tools really cost. I combine GitHub costs with AWS CUR 2.0 and charge them back to the right projects, so no złoty, euro or dollar slips away.
 - **Backend and ops:** APIs in FastAPI, Django and Spring Boot, Docker, GitHub Actions, and Grafana dashboards that show when something breaks.
 
 <h2><img src="./assets/h-projects.svg" height="32" alt="Projects" /></h2>
@@ -101,10 +102,10 @@ I build **AI agents on AWS** and the **data platforms** that feed them. I do it 
 <h2><img src="./assets/h-offduty.svg" height="32" alt="Off duty" /></h2>
 
 <p align="center">
-  <img src="./assets/garage.svg" width="100%" alt="A garage at night: a swinging heavy bag, boxing gloves, a barbell on a rack, a bicycle on the wall, an old TV with a knight sitting by a campfire, and a red coupe with its hood up." />
+  <img src="./assets/garage.svg" width="100%" alt="A home gym at night: a swinging heavy bag, boxing gloves and a loaded barbell, and next to it a hooded player in an armchair with a gamepad, playing a knight-by-the-campfire game on an old TV." />
 </p>
 
-K1 kickboxing, the gym, cycling and car modding. In between, story-driven games: I’ve played every Soulsborne, and it turns out to be good training for debugging.
+K1 kickboxing, the gym and story-driven games. I’ve played every Soulsborne, and it turns out to be good training for debugging.
 
 <h2><img src="./assets/h-activity.svg" height="32" alt="Activity" /></h2>
 
