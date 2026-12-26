@@ -116,7 +116,7 @@ K1 kickboxing, the gym, cycling and car modding. In between, story-driven games:
 </p>
 
 <p align="center">
-  <a href="https://jakub-rzadzki.dev/"><img src="./assets/b-portfolio.svg" height="48" alt="Portfolio" /></a>
+  <a href="https://jakubrzadzki.github.io/portfolio_website/"><img src="./assets/b-portfolio.svg" height="48" alt="Portfolio" /></a>
   &nbsp;&nbsp;
   <a href="https://www.linkedin.com/in/jakub-r%C4%85dzki-35b6413a0/"><img src="./assets/b-linkedin.svg" height="48" alt="LinkedIn" /></a>
 </p>
