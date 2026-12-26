@@ -1,289 +1,122 @@
-<div align="center">
- 
-# Jakub Rządzki
- 
-**AI & Data Engineer · building agents and data platforms on AWS**
- 
-<sub>Computer Science in Computer Engineering · Cracow University of Technology (PK)</sub>
-<br/>
-<sub>Associate Software Engineer · SII Poland</sub>
-</div>
- 
----
- 
-## About Me
- 
-> I'm an **AI & Data Engineer**. I build AI agents on AWS (**Strands Agents, Amazon Bedrock AgentCore, LiteLLM, MCP**) and data platforms: ETL pipelines, PySpark jobs and a Data Lakehouse. I care about how systems hold up under real use: **clean boundaries, scalable data architecture, observability and resilience**. I'm studying Computer Science in Computer Engineering at Cracow University of Technology while working commercially at SII Poland.
- 
-> I value consistency and hands-on practice over theory in isolation. The repositories here reflect that: **working systems, not tutorial reproductions.**
- 
----
- 
-## Tech Stack
- 
-### Languages
+<p align="center">
+  <img src="./assets/hero.svg" width="100%" alt="Jakub Rządzki, AI and Data Engineer. Pixel-art Kraków at night: a hooded coder on a rooftop, St. Mary’s Basilica, Wawel Castle and the Wawel dragon breathing fire." />
+</p>
+
+I build **AI agents on AWS** and the **data platforms** that feed them. I do it at SII Poland, while studying Computer Science in Computer Engineering at Cracow University of Technology. I learn by building, so everything below is a working system.
+
+<p align="center">
+  <img src="./assets/sheet.svg" width="100%" alt="Character sheet. Class: AI and Data Engineer. Guild: SII Poland. School: Cracow University of Technology. Home: Kraków, Poland. Trophies: Claude Certified Developer – Foundations; Red Hat System Administration I (course); INF.02 and INF.03 (state IT exams)." />
+</p>
+
+<h2><img src="./assets/h-work.svg" height="32" alt="What I do" /></h2>
+
+<p align="center">
+  <img src="./assets/work.svg" width="100%" alt="A factory in the clouds: raw data goes through bronze, silver and gold machines and reaches an AI agent, a robot that answers with it." />
+</p>
+
+- **Agents:** built with Strands Agents, shipped as container images to Amazon Bedrock AgentCore, models behind LiteLLM, tools over MCP. Developers and non-technical colleagues use them in their daily work.
+- **Data:** delta-load ETL in Python, PostgreSQL and AWS Lambda, PySpark jobs, and moving sources into a medallion lakehouse.
+- **Backend and ops:** APIs in FastAPI, Django and Spring Boot, Docker, GitHub Actions, and Grafana dashboards that show when something breaks.
+
+<h2><img src="./assets/h-projects.svg" height="32" alt="Projects" /></h2>
+
 <table>
   <tr>
-    <td align="center" width="90"><img src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/python.png" height="40" alt="Python" /><br><sub><b>Python</b></sub></td>
-    <td align="center" width="90"><img src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/c%2B%2B.png" height="40" alt="C++" /><br><sub><b>C++</b></sub></td>
-    <td align="center" width="90"><img src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/java.png" height="40" alt="Java" /><br><sub><b>Java</b></sub></td>
-  </tr>
-</table>
- 
-### AI & Agents
-<table>
-  <tr>
-    <td align="center" width="90"><img src="https://raw.githubusercontent.com/awslabs/aws-icons-for-plantuml/main/dist/ArtificialIntelligence/Bedrock.png" height="40" alt="Amazon Bedrock" /><br><sub><b>Amazon Bedrock</b></sub></td>
-    <td align="center" width="90"><img src="https://raw.githubusercontent.com/awslabs/aws-icons-for-plantuml/main/dist/ArtificialIntelligence/BedrockAgentCore.png" height="40" alt="Bedrock AgentCore" /><br><sub><b>Bedrock AgentCore</b></sub></td>
-    <td align="center" width="90"><img src="https://raw.githubusercontent.com/strands-agents/docs/main/site/public/favicon.svg" height="40" alt="Strands Agents" /><br><sub><b>Strands Agents</b></sub></td>
-    <td align="center" width="90"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/BerriAI/litellm/main/litellm/proxy/logo_monogram_dark.png" /><img src="https://raw.githubusercontent.com/BerriAI/litellm/main/litellm/proxy/logo_monogram.png" height="40" alt="LiteLLM" /></picture><br><sub><b>LiteLLM</b></sub></td>
-  </tr>
-  <tr>
-    <td align="center" width="90"><img src="https://raw.githubusercontent.com/lobehub/lobe-icons/refs/heads/master/packages/static-svg/icons/langchain-color.svg" height="40" alt="LangChain" /><br><sub><b>LangChain</b></sub></td>
-    <td align="center" width="90"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lobehub/lobe-icons/refs/heads/master/packages/static-png/dark/mcp.png" /><img src="https://raw.githubusercontent.com/lobehub/lobe-icons/refs/heads/master/packages/static-png/light/mcp.png" height="40" alt="MCP" /></picture><br><sub><b>MCP</b></sub></td>
-    <td align="center" width="90"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lobehub/lobe-icons/refs/heads/master/packages/static-png/dark/ollama.png" /><img src="https://raw.githubusercontent.com/lobehub/lobe-icons/refs/heads/master/packages/static-png/light/ollama.png" height="40" alt="Ollama" /></picture><br><sub><b>Ollama</b></sub></td>
-    <td align="center" width="90"><img src="https://raw.githubusercontent.com/lobehub/lobe-icons/refs/heads/master/packages/static-svg/icons/claudecode-color.svg" height="40" alt="Claude Code" /><br><sub><b>Claude Code</b></sub></td>
-  </tr>
-</table>
- 
-**The AWS agent stack**
- 
-| Service | What it does for an agent |
-|:---|:---|
-| **AgentCore Runtime** | Serverless hosting for agents shipped as container images (ECR) |
-| **AgentCore Memory** | Short-term conversation context and long-term memory |
-| **AgentCore Gateway** | Exposes APIs and Lambda functions as MCP tools |
-| **AgentCore Identity** | Authentication and credentials for agents and their tools |
-| **AgentCore Policy** | Deterministic allow/deny rules on tool calls |
-| **AgentCore Browser & Code Interpreter** | Managed browser sessions and sandboxed code execution |
-| **AgentCore Observability & Evaluations** | Traces, metrics and quality scoring |
-| **Bedrock Knowledge Bases** | Managed RAG over your own data |
-| **Bedrock Guardrails** | Content filtering and safety controls |
- 
-### Backend & Data
-<table>
-  <tr>
-    <td align="center" width="90">
-      <img src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/django.png" height="40" alt="Django" />
-      <br><sub><b>Django</b></sub>
+    <td width="50%" valign="top">
+      <a href="https://github.com/JakubRzadzki/Local-RAG-System"><img src="./assets/p-rag.svg" width="100%" alt="A llama in glasses reads documents and types an answer with source markers" /></a>
+      <br/><b><a href="https://github.com/JakubRzadzki/Local-RAG-System">Local RAG System</a></b>
+      <br/>Chat with your own documents, 100% locally. Answers stream in with the exact sources they came from. The RAG pipeline is written from scratch.
+      <br/><sub>Python · FastAPI · React · pgvector · Ollama · Docker</sub>
     </td>
-    <td align="center" width="90">
-      <img src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/fastapi.png" height="40" alt="FastAPI" />
-      <br><sub><b>FastAPI</b></sub>
-    </td>
-    <td align="center" width="90">
-      <img src="https://skillicons.dev/icons?i=spring" height="40" alt="Spring Boot" />
-      <br><sub><b>Spring Boot</b></sub>
-    </td>
-    <td align="center" width="90">
-      <img src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/rest.png" height="40" alt="REST" />
-      <br><sub><b>REST</b></sub>
-    </td>
-    <td align="center" width="90">
-      <img src="https://cdn.simpleicons.org/sqlalchemy/D71F00" height="40" alt="SQLAlchemy" />
-      <br><sub><b>SQLAlchemy</b></sub>
+    <td width="50%" valign="top">
+      <a href="https://github.com/JakubRzadzki/NO_HANDS"><img src="./assets/p-hands.svg" width="100%" alt="A webcam tracks a hand and the cursor on the screen follows it" /></a>
+      <br/><b><a href="https://github.com/JakubRzadzki/NO_HANDS">NO_HANDS</a></b>
+      <br/>Control a computer with your hand, eyes or head through an ordinary webcam. Made for people who can’t, or don’t want to, use a mouse.
+      <br/><sub>Python · MediaPipe · pynput · pytest · mypy</sub>
     </td>
   </tr>
- 
   <tr>
-    <td align="center" width="90">
-      <img src="https://cdn.simpleicons.org/pydantic/E92063" height="40" alt="Pydantic" />
-      <br><sub><b>Pydantic</b></sub>
+    <td width="50%" valign="top">
+      <a href="https://github.com/JakubRzadzki/visual_algo"><img src="./assets/p-edvr.svg" width="100%" alt="Heapsort drawn as a tree and as bars" /></a>
+      <br/><b><a href="https://github.com/JakubRzadzki/visual_algo">EDVR Algorithm Visualizer</a></b>
+      <br/>Run an algorithm in a sandbox and watch every step. University project, built and defended with a course partner.
+      <br/><sub>Go · Gin · React · TypeScript · Docker</sub>
     </td>
-    <td align="center" width="90">
-      <img src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/pytest.png" height="40" alt="pytest" />
-      <br><sub><b>pytest</b></sub>
-    </td>
-    <td align="center" width="90">
-      <img src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/postgresql.png" height="40" alt="PostgreSQL" />
-      <br><sub><b>PostgreSQL</b></sub>
-    </td>
-    <td align="center" width="90">
-      <img src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/mysql.png" height="40" alt="MySQL" />
-      <br><sub><b>MySQL</b></sub>
-    </td>
-    <td align="center" width="90">
-      <img src="https://cdn.simpleicons.org/mariadb/003545" height="40" alt="MariaDB" />
-      <br><sub><b>MariaDB</b></sub>
+    <td width="50%" valign="top">
+      <img src="./assets/p-hotel.svg" width="100%" alt="Two guests want the last room, one of them gets a 409" />
+      <br/><b>Hotel Booking System</b>
+      <br/>Two guests, one room left, same second. Booking backend that handles the race, with JWT auth.
+      <br/><sub>Java · Spring Boot · Spring Security · Docker</sub>
     </td>
   </tr>
- 
   <tr>
-    <td align="center" width="90">
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" height="40" alt="SQL Server" />
-      <br><sub><b>SQL Server</b></sub>
+    <td width="50%" valign="top">
+      <a href="https://github.com/JakubRzadzki/colloq"><img src="./assets/p-colloq.svg" width="100%" alt="Student notes on a cork board, the best one climbs to first place" /></a>
+      <br/><b><a href="https://github.com/JakubRzadzki/colloq">Colloq</a></b>
+      <br/>Note sharing for students: ranking, versions and reviews, so the good notes rise to the top.
+      <br/><sub>FastAPI · React · TypeScript · PostgreSQL</sub>
     </td>
-    <td align="center" width="90">
-      <img src="https://cdn.simpleicons.org/sqlite/003B57" height="40" alt="SQLite" />
-      <br><sub><b>SQLite</b></sub>
-    </td>
-    <td align="center" width="90">
-      <img src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/pandas.png" height="40" alt="Pandas" />
-      <br><sub><b>Pandas</b></sub>
-    </td>
-    <td align="center" width="90">
-      <img src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/numpy.png" height="40" alt="NumPy" />
-      <br><sub><b>NumPy</b></sub>
-    </td>
-    <td align="center" width="90">
-      <img src="https://raw.githubusercontent.com/gilbarbara/logos/main/logos/apache-spark.svg" height="40" alt="PySpark" />
-      <br><sub><b>PySpark</b></sub>
+    <td width="50%" valign="top">
+      <a href="https://github.com/JakubRzadzki/Rubik_cube"><img src="./assets/p-cube.svg" width="100%" alt="A 3D Rubik’s Cube solving itself" /></a>
+      <br/><b><a href="https://github.com/JakubRzadzki/Rubik_cube">Rubik’s Cube</a></b>
+      <br/>A 3D cube you can grab and turn with the mouse. A side project to stay close to C++.
+      <br/><sub>C++17 · Raylib</sub>
     </td>
   </tr>
 </table>
- 
-### Frontend
+
+<h2><img src="./assets/h-stack.svg" height="32" alt="Inventory" /></h2>
+
 <table>
   <tr>
-    <td align="center" width="90"><img src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/react.png" height="40" alt="React" /><br><sub><b>React</b></sub></td>
-    <td align="center" width="90"><img src="https://cdn.simpleicons.org/tailwindcss/38B2AC" height="40" alt="TailwindCSS" /><br><sub><b>TailwindCSS</b></sub></td>
-    <td align="center" width="90"><img src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/vite.png" height="40" alt="Vite" /><br><sub><b>Vite</b></sub></td>
+    <td><b>AI and agents</b></td>
+    <td><img src="https://raw.githubusercontent.com/awslabs/aws-icons-for-plantuml/main/dist/ArtificialIntelligence/Bedrock.png" height="34" alt="Amazon Bedrock" title="Amazon Bedrock" />&nbsp; <img src="https://raw.githubusercontent.com/awslabs/aws-icons-for-plantuml/main/dist/ArtificialIntelligence/BedrockAgentCore.png" height="34" alt="Bedrock AgentCore" title="Bedrock AgentCore" />&nbsp; <img src="https://raw.githubusercontent.com/strands-agents/docs/main/site/public/favicon.svg" height="34" alt="Strands Agents" title="Strands Agents" />&nbsp; <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/BerriAI/litellm/main/litellm/proxy/logo_monogram_dark.png" /><img src="https://raw.githubusercontent.com/BerriAI/litellm/main/litellm/proxy/logo_monogram.png" height="34" alt="LiteLLM" title="LiteLLM" /></picture>&nbsp; <img src="https://raw.githubusercontent.com/lobehub/lobe-icons/refs/heads/master/packages/static-svg/icons/langchain-color.svg" height="34" alt="LangChain" title="LangChain" />&nbsp; <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lobehub/lobe-icons/refs/heads/master/packages/static-png/dark/mcp.png" /><img src="https://raw.githubusercontent.com/lobehub/lobe-icons/refs/heads/master/packages/static-png/light/mcp.png" height="34" alt="MCP" title="MCP" /></picture>&nbsp; <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lobehub/lobe-icons/refs/heads/master/packages/static-png/dark/ollama.png" /><img src="https://raw.githubusercontent.com/lobehub/lobe-icons/refs/heads/master/packages/static-png/light/ollama.png" height="34" alt="Ollama" title="Ollama" /></picture>&nbsp; <img src="https://raw.githubusercontent.com/lobehub/lobe-icons/refs/heads/master/packages/static-svg/icons/claudecode-color.svg" height="34" alt="Claude Code" title="Claude Code" /><br/><sub>Amazon Bedrock · Bedrock AgentCore · Strands Agents · LiteLLM · LangChain · MCP · Ollama · Claude Code</sub></td>
+  </tr>
+  <tr>
+    <td><b>Languages</b></td>
+    <td><img src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/python.png" height="34" alt="Python" title="Python" />&nbsp; <img src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/java.png" height="34" alt="Java" title="Java" />&nbsp; <img src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/c%2B%2B.png" height="34" alt="C++" title="C++" /><br/><sub>Python · Java · C++</sub></td>
+  </tr>
+  <tr>
+    <td><b>Backend</b></td>
+    <td><img src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/fastapi.png" height="34" alt="FastAPI" title="FastAPI" />&nbsp; <img src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/django.png" height="34" alt="Django" title="Django" />&nbsp; <img src="https://skillicons.dev/icons?i=spring" height="34" alt="Spring Boot" title="Spring Boot" />&nbsp; <img src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/rest.png" height="34" alt="REST" title="REST" />&nbsp; <img src="https://cdn.simpleicons.org/sqlalchemy/D71F00" height="34" alt="SQLAlchemy" title="SQLAlchemy" />&nbsp; <img src="https://cdn.simpleicons.org/pydantic/E92063" height="34" alt="Pydantic" title="Pydantic" />&nbsp; <img src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/pytest.png" height="34" alt="pytest" title="pytest" /><br/><sub>FastAPI · Django · Spring Boot · REST · SQLAlchemy · Pydantic · pytest</sub></td>
+  </tr>
+  <tr>
+    <td><b>Data</b></td>
+    <td><img src="https://raw.githubusercontent.com/gilbarbara/logos/main/logos/apache-spark.svg" height="34" alt="PySpark" title="PySpark" />&nbsp; <img src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/pandas.png" height="34" alt="Pandas" title="Pandas" />&nbsp; <img src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/numpy.png" height="34" alt="NumPy" title="NumPy" />&nbsp; <img src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/postgresql.png" height="34" alt="PostgreSQL" title="PostgreSQL" />&nbsp; <img src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/mysql.png" height="34" alt="MySQL" title="MySQL" />&nbsp; <img src="https://cdn.simpleicons.org/mariadb/003545/7fb4dc" height="34" alt="MariaDB" title="MariaDB" />&nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" height="34" alt="SQL Server" title="SQL Server" />&nbsp; <img src="https://cdn.simpleicons.org/sqlite/003B57/7fb4dc" height="34" alt="SQLite" title="SQLite" /><br/><sub>PySpark · Pandas · NumPy · PostgreSQL · MySQL · MariaDB · SQL Server · SQLite</sub></td>
+  </tr>
+  <tr>
+    <td><b>AWS</b></td>
+    <td><img src="https://raw.githubusercontent.com/gilbarbara/logos/main/logos/aws-s3.svg" height="34" alt="S3" title="S3" />&nbsp; <img src="https://raw.githubusercontent.com/gilbarbara/logos/main/logos/aws-lambda.svg" height="34" alt="Lambda" title="Lambda" />&nbsp; <img src="https://raw.githubusercontent.com/gilbarbara/logos/main/logos/aws-glue.svg" height="34" alt="Glue" title="Glue" />&nbsp; <img src="https://raw.githubusercontent.com/gilbarbara/logos/main/logos/aws-athena.svg" height="34" alt="Athena" title="Athena" />&nbsp; <img src="https://raw.githubusercontent.com/gilbarbara/logos/main/logos/aws-eventbridge.svg" height="34" alt="EventBridge" title="EventBridge" />&nbsp; <img src="https://raw.githubusercontent.com/gilbarbara/logos/main/logos/aws-step-functions.svg" height="34" alt="Step Functions" title="Step Functions" />&nbsp; <img src="https://raw.githubusercontent.com/gilbarbara/logos/main/logos/aws-ec2.svg" height="34" alt="EC2" title="EC2" />&nbsp; <img src="https://raw.githubusercontent.com/awslabs/aws-icons-for-plantuml/main/dist/Containers/ElasticContainerRegistry.png" height="34" alt="ECR" title="ECR" />&nbsp; <img src="https://raw.githubusercontent.com/awslabs/aws-icons-for-plantuml/main/dist/ManagementGovernance/CloudWatch.png" height="34" alt="CloudWatch" title="CloudWatch" />&nbsp; <img src="https://raw.githubusercontent.com/awslabs/aws-icons-for-plantuml/main/dist/Database/Neptune.png" height="34" alt="Amazon Neptune" title="Amazon Neptune" /><br/><sub>S3 · Lambda · Glue · Athena · EventBridge · Step Functions · EC2 · ECR · CloudWatch · Amazon Neptune</sub></td>
+  </tr>
+  <tr>
+    <td><b>Ops</b></td>
+    <td><img src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/docker.png" height="34" alt="Docker" title="Docker" />&nbsp; <img src="https://skillicons.dev/icons?i=githubactions" height="34" alt="GitHub Actions" title="GitHub Actions" />&nbsp; <img src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/grafana.png" height="34" alt="Grafana" title="Grafana" />&nbsp; <img src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/git.png" height="34" alt="Git" title="Git" />&nbsp; <img src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/linux.png" height="34" alt="Linux" title="Linux" /><br/><sub>Docker · GitHub Actions · Grafana · Git · Linux</sub></td>
+  </tr>
+  <tr>
+    <td><b>Frontend</b></td>
+    <td><img src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/react.png" height="34" alt="React" title="React" />&nbsp; <img src="https://cdn.simpleicons.org/tailwindcss/38B2AC" height="34" alt="TailwindCSS" title="TailwindCSS" />&nbsp; <img src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/vite.png" height="34" alt="Vite" title="Vite" /><br/><sub>React · TailwindCSS · Vite</sub></td>
   </tr>
 </table>
- 
-### Cloud & Infrastructure
-<table>
-  <tr>
-    <td align="center" width="90"><img src="https://raw.githubusercontent.com/gilbarbara/logos/main/logos/aws.svg" height="40" alt="AWS" /><br><sub><b>AWS</b></sub></td>
-    <td align="center" width="90"><img src="https://raw.githubusercontent.com/gilbarbara/logos/main/logos/aws-s3.svg" height="40" alt="S3" /><br><sub><b>S3</b></sub></td>
-    <td align="center" width="90"><img src="https://raw.githubusercontent.com/gilbarbara/logos/main/logos/aws-lambda.svg" height="40" alt="Lambda" /><br><sub><b>Lambda</b></sub></td>
-    <td align="center" width="90"><img src="https://raw.githubusercontent.com/gilbarbara/logos/main/logos/aws-ec2.svg" height="40" alt="EC2" /><br><sub><b>EC2</b></sub></td>
-  </tr>
-  <tr>
-    <td align="center" width="90"><img src="https://raw.githubusercontent.com/gilbarbara/logos/main/logos/aws-glue.svg" height="40" alt="Glue" /><br><sub><b>Glue</b></sub></td>
-    <td align="center" width="90"><img src="https://raw.githubusercontent.com/gilbarbara/logos/main/logos/aws-athena.svg" height="40" alt="Athena" /><br><sub><b>Athena</b></sub></td>
-    <td align="center" width="90"><img src="https://raw.githubusercontent.com/gilbarbara/logos/main/logos/aws-eventbridge.svg" height="40" alt="EventBridge" /><br><sub><b>EventBridge</b></sub></td>
-    <td align="center" width="90"><img src="https://raw.githubusercontent.com/gilbarbara/logos/main/logos/aws-step-functions.svg" height="40" alt="Step Functions" /><br><sub><b>Step Functions</b></sub></td>
-  </tr>
-  <tr>
-    <td align="center" width="90"><img src="https://raw.githubusercontent.com/awslabs/aws-icons-for-plantuml/main/dist/Containers/ElasticContainerRegistry.png" height="40" alt="ECR" /><br><sub><b>ECR</b></sub></td>
-    <td align="center" width="90"><img src="https://raw.githubusercontent.com/awslabs/aws-icons-for-plantuml/main/dist/ManagementGovernance/CloudWatch.png" height="40" alt="CloudWatch" /><br><sub><b>CloudWatch</b></sub></td>
-    <td align="center" width="90"><img src="https://raw.githubusercontent.com/awslabs/aws-icons-for-plantuml/main/dist/Database/Neptune.png" height="40" alt="Amazon Neptune" /><br><sub><b>Neptune</b><br>graph DB</sub></td>
-  </tr>
-</table>
- 
-### DevOps & Observability
-<table>
-  <tr>
-    <td align="center" width="90"><img src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/docker.png" height="40" alt="Docker" /><br><sub><b>Docker</b></sub></td>
-    <td align="center" width="90"><img src="https://skillicons.dev/icons?i=githubactions" height="40" alt="GitHub Actions" /><br><sub><b>GitHub Actions</b></sub></td>
-    <td align="center" width="90"><img src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/grafana.png" height="40" alt="Grafana" /><br><sub><b>Grafana</b></sub></td>
-    <td align="center" width="90"><img src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/git.png" height="40" alt="Git" /><br><sub><b>Git</b></sub></td>
-    <td align="center" width="90"><img src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/linux.png" height="40" alt="Linux" /><br><sub><b>Linux</b></sub></td>
-  </tr>
-</table>
- 
----
- 
-## Featured Projects
- 
-<table>
-  <tr>
-    <td width="24%"><b>Local RAG System</b><br/><sub>finalized</sub></td>
-    <td>Full-stack RAG chat over your own documents, built from scratch without LangChain: pgvector search, streamed answers from local Ollama models with cited sources, saved chat history and optional web search.<br/><sub><b>Python</b> · <b>FastAPI</b> · <b>React</b> + <b>TypeScript</b> · <b>PostgreSQL</b> (pgvector) · Ollama · <b>Docker</b></sub></td>
-  </tr>
-  <tr>
-    <td><b><a href="https://github.com/JakubRzadzki/NO_HANDS">NO_HANDS</a></b><br/><sub>new</sub></td>
-    <td>Hands-free computer control through a webcam. Hand, eye and head tracking (MediaPipe) is translated into mouse and keyboard input, entirely locally on the CPU, with modes for cursor control, presentations, gaze and head gestures. Gesture engines are decoupled from the OS layer and tested with simulated input. Built with AI engineering workflows, out of a wish to build something different: a tool that could make computers easier to use for people who can't, or don't want to, rely on a mouse and keyboard.<br/><sub><b>Python</b> · <b>MediaPipe</b> · pynput · pytest · ruff · mypy</sub></td>
-  </tr>
-  <tr>
-    <td><b>EDVR Algorithm Visualizer</b><br/><sub>academic: built & defended</sub></td>
-    <td>Interactive visualizer for the EDVR algorithm, built with a course partner. Full-stack with a Go backend.<br/><sub><b>Go</b> (Gin) · <b>React</b> + <b>TypeScript</b> · <b>Docker</b></sub></td>
-  </tr>
-  <tr>
-    <td><b>Hotel Booking System</b><br/><sub>finalized</sub></td>
-    <td>Production-style booking backend with concurrency handling, JWT auth and containerized deployment.<br/><sub><b>Java</b> · <b>Spring Boot</b> · Spring Security/JWT · <b>Docker</b></sub></td>
-  </tr>
-  <tr>
-    <td><b>Colloq</b><br/><sub>earlier project</sub></td>
-    <td>Full-stack note-sharing platform for university students with ranking, versioning and reviews.<br/><sub><b>FastAPI</b> · <b>React</b></sub></td>
-  </tr>
-  <tr>
-    <td><b>Rubik's Cube</b><br/><sub>side project</sub></td>
-    <td>Interactive 3x3 Rubik's Cube simulator with 3D animations, orbital camera and mouse-drag face rotations.<br/><sub><b>C++17</b> · Raylib</sub></td>
-  </tr>
-</table>
- 
-<sub>More on <a href="https://github.com/jakubrzadzki?tab=repositories">GitHub</a></sub>
- 
----
- 
-## What I Work On
- 
-- **AI agents on AWS:** building agents with **Strands Agents**, shipped as container images through ECR to **Amazon Bedrock AgentCore**, with model calls routed through **LiteLLM** and tools connected over **MCP**. They help both developers and non-technical users in their daily work.
-- **Data engineering at SII:** delta-load ETL pipelines (Python, PostgreSQL, GitHub Actions, AWS Lambda), PySpark jobs, and migrating data sources into a Data Lakehouse using the medallion architecture. Observability through **Grafana** dashboards with custom panels.
-- **Backend services** in **Python (Django, FastAPI)** and **Java (Spring Boot)**: clean boundaries, testability, production-grade APIs.
-- **Dockerized deployments**, CI/CD pipelines and SQL query optimization.
-- **AI-assisted development** (Claude Code, GitHub Copilot) to move faster on scaffolding and debugging, not as a substitute for understanding the code.
- 
----
- 
-## Focus Areas
- 
-<div align="center">
- 
-| AI Agents | Data Platforms | Observability | Engineering |
-|:---:|:---:|:---:|:---:|
-| Tools, memory & context management | ETL, Spark & medallion lakehouse | Logging, metrics, tracing | Clean, maintainable boundaries |
-| **AgentCore · Strands · MCP** | **Data modeling & pipelines** | **Grafana & CI/CD** | **System design & algorithms** |
- 
-</div>
- 
----
- 
-## GitHub Activity
- 
-<div align="center">
- 
-<a href="https://github.com/jakubrzadzki">
-  <img src="https://streak-stats.demolab.com/?user=jakubrzadzki&theme=github-dark-blue&hide_border=true&background=0d1117&stroke=30363d&ring=8b5cf6&fire=8b5cf6&currStreakLabel=58a6ff&sideLabels=58a6ff&currStreakNum=c9d1d9&sideNums=c9d1d9&dates=8b949e" alt="GitHub Streak" />
-</a>
- 
-<br/><br/>
- 
-<a href="https://github.com/jakubrzadzki">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=jakubrzadzki&theme=github_dark" alt="Contribution Graph" width="95%" />
-</a>
- 
-<br/>
- 
-<a href="https://github.com/jakubrzadzki">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=jakubrzadzki&theme=github_dark" height="180" alt="Stats" />
-</a>
-&nbsp;
-<a href="https://github.com/jakubrzadzki">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=jakubrzadzki&theme=github_dark" height="180" alt="Top Languages by Repo" />
-</a>
-&nbsp;
-<a href="https://github.com/jakubrzadzki">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=jakubrzadzki&theme=github_dark" height="180" alt="Top Languages by Commits" />
-</a>
- 
-<br/><br/>
- 
-<img src="https://img.shields.io/github/followers/jakubrzadzki?label=Followers&style=for-the-badge&logo=github&logoColor=white&color=8b5cf6&labelColor=0d1117" alt="GitHub followers" />
- 
-</div>
- 
----
- 
-## Contact
- 
-<div align="center">
- 
-<a href="https://jakub-rzadzki.dev/" target="_blank">
-  <img src="https://img.shields.io/badge/Portfolio-Visit_My_Site-080b0f?style=for-the-badge&logo=react&logoColor=61DAFB&labelColor=1a1a2e" alt="Portfolio" />
-</a>
-&nbsp;&nbsp;
-<a href="https://www.linkedin.com/in/jakub-r%C4%85dzki-35b6413a0/" target="_blank">
-  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
- 
-</div>
- 
----
- 
-<div align="center">
-  <sub><b>Kraków, Poland</b></sub>
-</div>
- 
+
+<h2><img src="./assets/h-offduty.svg" height="32" alt="Off duty" /></h2>
+
+<p align="center">
+  <img src="./assets/garage.svg" width="100%" alt="A garage at night: a swinging heavy bag, boxing gloves, a barbell on a rack, a bicycle on the wall, an old TV with a knight sitting by a campfire, and a red coupe with its hood up." />
+</p>
+
+K1 kickboxing, the gym, cycling and car modding. In between, story-driven games: I’ve played every Soulsborne, and it turns out to be good training for debugging.
+
+<h2><img src="./assets/h-activity.svg" height="32" alt="Activity" /></h2>
+
+<p align="center">
+  <a href="https://github.com/JakubRzadzki"><img src="https://streak-stats.demolab.com/?user=jakubrzadzki&background=111a33&border=96473a&stroke=96473a&ring=f0b541&fire=ff7a2f&currStreakNum=f6e7c8&sideNums=f6e7c8&currStreakLabel=f0b541&sideLabels=5fae98&dates=a9c2bd&border_radius=0" alt="GitHub streak" /></a>
+</p>
+<p align="center">
+  <a href="https://github.com/JakubRzadzki"><img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=jakubrzadzki&theme=github_dark" width="95%" alt="Contribution graph" /></a>
+</p>
+
+<p align="center">
+  <a href="https://jakub-rzadzki.dev/"><img src="./assets/b-portfolio.svg" height="48" alt="Portfolio" /></a>
+  &nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/jakub-r%C4%85dzki-35b6413a0/"><img src="./assets/b-linkedin.svg" height="48" alt="LinkedIn" /></a>
+</p>
